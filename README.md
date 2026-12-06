@@ -302,3 +302,7 @@ BTK Akademi Go Dili serüvenindeki tüm başarılarımı, teknik kazanımlarım�
 > *"Kodun her zaman temiz, derleyicin hatasız ve asenkron kanalların her daim açık olsun!"*
 
 README dokümantasyonunun sonuna geldiysen, Go'nun büyülü dünyasına girmek için artık tamamen hazırsın demektir. Şimdi terminali aç, `go run` yaz ve dijital evreni Go ile şekillendirmeye başla! 🧑‍💻🚀
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
