@@ -303,10 +303,12 @@ BTK Akademi Go Dili serüvenindeki tüm başarılarımı, teknik kazanımlarım�
 
 README dokümantasyonunun sonuna geldiysen, Go'nun büyülü dünyasına girmek için artık tamamen hazırsın demektir. Şimdi terminali aç, `go run` yaz ve dijital evreni Go ile şekillendirmeye başla! 🧑‍💻🚀
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
