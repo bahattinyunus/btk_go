@@ -45,7 +45,7 @@ Projelerimiz, yazılım mühendisliğinin temel prensiplerine sadık kalarak, bi
 
 ---
 
-## � Proje Klasörleri ve Pedagojik Yapı
+## • Proje Klasörleri ve Pedagojik Yapı
 
 Her klasör, belirli bir mühendislik problemini çözmek veya bir dil özelliğini ustalıkla kullanmak üzere tasarlanmıştır. Bu dizin ağacı, Go öğrenim yolculuğunuzun yol haritasıdır:
 
